@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/KIIT/OneDrive/Desktop/ML_flow%20experiment/mlruns/0/models/m-1d0b8e413e734c85bafb5e9ceadb8fbc/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-1d0b8e413e734c85bafb5e9ceadb8fbc
+model_size_bytes: 879
+model_uuid: m-1d0b8e413e734c85bafb5e9ceadb8fbc
+prompts: null
+run_id: 7343d3541ad94906b20d0e233b22cd32
+utc_time_created: '2025-10-05 12:03:12.104918'

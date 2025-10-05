@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/KIIT/OneDrive/Desktop/ML_flow%20experiment/mlruns/0/models/m-1d0b8e413e734c85bafb5e9ceadb8fbc/artifacts
+creation_timestamp: 1759665792021
+experiment_id: '0'
+last_updated_timestamp: 1759665806041
+model_id: m-1d0b8e413e734c85bafb5e9ceadb8fbc
+model_type: null
+name: model
+source_run_id: 7343d3541ad94906b20d0e233b22cd32
+status: 2
+status_message: null
